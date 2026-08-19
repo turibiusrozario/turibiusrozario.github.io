@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-02-23'
+  last_updated: '2026-08-19'
 papers:
   tzZvB3kAAAAJ:9yKSN-GCB0IC:
     citations: 2
     title: A tutorial on neural networks and gradient-free training
     year: '2022'
   tzZvB3kAAAAJ:d1gkVwhDpl0C:
-    citations: 0
+    citations: 1
     title: A Novel Neural Filter to Improve Accuracy of Neural Network Models of Dynamic Systems
     year: '2025'
   tzZvB3kAAAAJ:u-x6o8ySG0sC:
