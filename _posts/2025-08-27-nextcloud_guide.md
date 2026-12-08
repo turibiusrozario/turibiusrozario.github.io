@@ -13,9 +13,7 @@ Microsoft 365 and Google Suite. Imagine Google Drive, Calendar, Notes,
 Photos, Meet, and more, but completely self-hosted, secure, and truly yours.
 With Nextcloud, <it>you own your data</it>.
 
-I host my own Nextcloud server at <a href="https://alexandria.turibiusrozario.com/">
-alexandria.turibiusrozario.com
-</a> that I regularly use for all personal files
+I host my own Nextcloud server that I regularly use for all personal files
 and activities. This is done using a Raspberry Pi 4, an external hard drive,
 and a domain. Below is a guide on setting Nextcloud up. This guide is
 tested and true as of 2025-08-29.
