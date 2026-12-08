@@ -2,12 +2,12 @@
 layout: page
 permalink: /research/
 title: Research
-description: My intended focus is in the fields related to renewable energy, climate change reversal, and sustainability. My current or previous research experiences are listed below.
+description: My intended focus is in the fields related to sustainability with a big focus on electrochemistry and transport phenomena.
 nav: true
 nav_order: 4
 ---
 
-# Transient Behavior of Electrochemically Induced Oxygen Partial Pressure | Dr. Srikanth Gpalan
+# Transient Behavior of Electrochemically Induced Oxygen Partial Pressure | Dr. Srikanth Gopalan
 
 ## January 2026 &mdash; Present
 
