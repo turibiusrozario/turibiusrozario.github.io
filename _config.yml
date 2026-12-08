@@ -9,9 +9,9 @@ last_name: Rozario
 contact_note: >
   You can best reach me at my email for professional communication; matrix otherwise.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Welcome to my website! Here you can learn more about me, my work, my ideas, and also some of my tutorials.
+  Mechanical Engineer (Master's thesis defended) passionate about research, sustainability, and community building.
 footer_text: >
-keywords: portfolio, turibius, rozario, phd, boston, umbc, university
+keywords: portfolio, turibius, rozario, ms, boston, umbc, university
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: icon-tab.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 url: https://turibiusrozario.com # the base hostname & protocol for your site
