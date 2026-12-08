@@ -20,7 +20,7 @@ international competition with the objective of having an autonomous aircraft
 under 55 pounds perform missions such as delivering payload, mapping, identifying
 objects, all while having design and performance constraints. As a part of the
 competition requirement, a team website, design report and proof of flight video
-had to be produced. In the actual fly-off, the team placed 19th out of 81 registered
+had to be produced. In the actual fly-off, the team placed 17th (overall) out of 81 registered
 teams. A video of the competition can be found <a href="https://www.instagram.com/p/DLeCVutoYaw/">here</a>.
 
   <div class="post" style="width:100%; margin:0 auto;">
