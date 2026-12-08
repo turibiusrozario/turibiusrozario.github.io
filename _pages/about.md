@@ -2,14 +2,14 @@
 layout: about
 title: About
 permalink: /
-subtitle: Boston University, Mechanical Engineering PhD student
+subtitle: Boston University, Mechanical Engineering Master's student
 
 profile:
   align: right
   image: prof_pic.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Boston, MA 02134</p>
+    <p>Boston, MA</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -30,19 +30,39 @@ latest_posts:
   limit: 6 # leave blank to include all the blog posts
 ---
 
-I am Turibius Rozario, a first-year Mechanical Engineering PhD student at Boston
-University. I build drones as a hobby, enjoy exploring new fields
-(metaphorically and literally), and am interested in research topics surrounding
-renewable energy, climate change mitigation, and sustainability.
+I am Turibius. I intend to be a chief scientific policy advisor and
+promote sustainable energy technologies, mitigate environmental effects, and
+reverse climate change. I do technical renewable energy related research, create
+communities of unlikely community members, and identify timeless social
+accelerators to further bring science and research to the forefront of
+policy-making.
 
-I’m driven by a practical, interdisciplinary approach to energy and
-sustainability — research and projects that improve people's lives, shape better
-policy, and broaden access to opportunity. I care about equity and
-collaboration: diverse perspectives make stronger solutions, especially when
-tackling systemic challenges like climate change and out-group homogeneity-based
-conflict.
+This website is intended to
+- provide helpful tutorials and guides for enthusiasts interested in the work I do,
+- showcase my projects and experiences for recruiters and recommenders, and
+- serve as a repository of ideas.
 
-This website showcases my projects and skills for recruiters and
-recommenders, provide tutorials and guides for hobbyists interested in the work
-I do, act as a collection of resources and findings for the
-curious, and just a space for me to let out some of my thoughts to the world.
+I am strongly fond of interdisciplinary approaches and atypical mindsets. Many
+of the world's "wicked" problems touch several aspects of life—such as climate
+change affecting American coffee to warfare in sub-Saharan Africa—and
+many traditional solutions do not completely solve the challenges—such as
+microfinance on poverty. Consider some of these interdisciplinary and atypical
+questions:
+- What are some core beliefs that, if deeply possessed by people, would
+    significantly improve their lives?
+- Given modern sensors and fire-prevention mechanism, what if we used hydrogen
+    airships as a means of transporting massive wind turbine parts, and used the
+    hydrogen to power the facilities that assemble the wind turbine? After the
+    turbine is built, the airship can either be filled with hydrogen as a
+    storage mechanism for renewable energy intermittency, or be shipped to places
+    where energy is needed.
+- So long as genetic mutations exist, predators—the stereotypical psychopath—will exist. How can
+    reward-punishment systems be designed so that predatorial *behavior* is not
+    *expressed*?
+
+If you are interested in talking through some of these thoughts, want to share
+your ideas, or want to ask about
+[ClimateOrgMap.Earth](https://climateorgmap.earth) and some of my other
+projects, I'm open to having a one-on-one conversation. You can reach out to me
+with any of the contact options below (the buttons are clickable!)
+
