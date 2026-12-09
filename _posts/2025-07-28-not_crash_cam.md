@@ -12,5 +12,5 @@ featured: false
 
 <video controls preload="none" width="100%" poster="https://alexandria.turibiusrozario.com/s/TiCPiE3jJRWoTXQ/preview">
     <source
-        src=https://alexandria.turibiusrozario.com/s/TiCPiE3jJRWoTXQ/download" type="video/mp4">
+        src="https://alexandria.turibiusrozario.com/s/TiCPiE3jJRWoTXQ/download" type="video/mp4">
 </video>
