@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-research",
           title: "Research",
-          description: "My intended focus is in the fields related to renewable energy, climate change reversal, and sustainability. My current or previous research experiences are listed below.",
+          description: "My intended focus is in the fields related to sustainability with a big focus on electrochemistry and transport phenomena.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -64,7 +64,7 @@ ninja.data = [{
         },
       },{id: "post-useful-linux-applications",
         
-          title: "Useful *Linux* Applications",
+          title: "Useful Linux Applications",
         
         description: "Linux applications that I use commonly",
         section: "Posts",
