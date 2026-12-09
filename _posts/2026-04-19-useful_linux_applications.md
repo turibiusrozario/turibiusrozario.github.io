@@ -16,12 +16,12 @@ years, I found some highly useful applications. Here are my favorites:
   help. Install:
   `bash
 sudo apt install btop
-    `
+  `
 - **CopyQ**: Clipboard manager. Retains a history of copied things and allows
   searching. Install:
   `bash
 sudo apt install copyq 
-    `
+  `
 - **drawio**: Draw.io supports GNU/Linux!
 
 - **FreeFileSync**: Allows easy file synchronization.
@@ -31,22 +31,22 @@ sudo apt install copyq
   part of it is due to less features. Install:
   `bash
 sudo apt install inkscape 
-    `
+  `
 - **Joplin**: This is a note taking application that is cross-platform. If you
   have several small notes that are not inter-connected, then I highly
   recommend this. Use cases include journalling, notetaking for a non-math
   class, todos, etc. Install:
   `bash
 wget -O - https://raw.githubusercontent.com/laurent22/joplin/dev/Joplin_install_and_update.sh | bash 
-    `
+  `
 - **KDE Connect**: Allows cross-platform connection between devices. Install:
   `bash
 sudo apt install kdeconnect 
-    `
+  `
 - **Kdenlive**: Simple video editing software.
   `bash 
 sudo apt install kdenlive 
-    `
+  `
 - **kitty** with **fish** and **atuin** = pretty nice terminal. Setting this up
   was slightly cumbersome, so I will assume you are tech-savvy enough to
   install it yourself.
@@ -55,7 +55,7 @@ sudo apt install kdenlive
   research papers. You can also use Inkscape for this. Install:
   `bash 
 sudo apt install krop 
-    `
+  `
 - **Logseq**: A more powerful note-taking app. Unlike Joplin, notes can be
   inter-connected. This greatly improves note-taking for research, where many
   papers might cite each other, or ideas maybe linked to each other. I
@@ -76,7 +76,7 @@ sudo apt install krop
   option, but that is a bit too advanced. Install:
   `bash
 sudo apt install pdfarranger
-    `
+  `
 - **Qalculate!**: Literally the best calculator I have ever used! Allows unit
   conversions while performing calculations. Great for using mixed units. Also
   allows plotting and storing variables! Here's their
@@ -93,7 +93,7 @@ sudo apt install pdfarranger
 - **Zathura**: Simple PDF viewer. Install:
   `bash 
 sudo apt install zathura 
-    `
+  `
 - **Zotero**: Library for research papers and more. Zotero also has a great note
   taking feature. To install, see their
   [website](https://www.zotero.org/support/installation).
@@ -109,7 +109,7 @@ Additional background applications:
   the way. Install:
   `bash 
 sudo apt install ibus-typing-booster 
-    `
+  `
 - **reveal.js**: Presentations using HTML. I like this since using HTML allows
   me to focus on content. Additionally, it is great at math (like LaTeX
   Beamer) and videos (like Google Slides).
