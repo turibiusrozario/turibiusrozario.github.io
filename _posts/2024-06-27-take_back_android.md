@@ -27,7 +27,7 @@ apps made by big tech tend to be. My process was as follows:
   <li> Regaining ability to use Google applications.</li>
 </ol>
 
-<a href="https://divestos.org/misc/e.txt">Here</a> is a comparison of some
+<a href="https://privacytools.io/mobile-os">Here</a> is a list of some
 of the major open-source OS that does not have tracking, and is Google free.
 If you use a Pixel device, it is best to use <a
 href="https://grapheneos.org/">GrapheneOS</a>. Otherwise, <a

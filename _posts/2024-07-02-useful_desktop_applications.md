@@ -29,7 +29,7 @@ over to Linux (Mint and Kubuntu).
         papers).
   </li>
   <li>
-    <a href="draw.io">draw.io</a> (Desktop, Web):
+    <a href="https://draw.io">draw.io</a> (Desktop, Web):
     A very easy-to-use and free diagram making software.
   </li>
   <li>

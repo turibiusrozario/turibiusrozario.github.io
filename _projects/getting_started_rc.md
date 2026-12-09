@@ -113,9 +113,10 @@ used to measure continuity and voltage for electronic parts.
 
 You will need a dedicated battery charger for the <i>lithium</i> batteries.
 I personally use
-<a href="https://www.amazon.com/Charger-Battery-Balance-Discharger-Adapter/dp/B07R18YNZQ">
+<a href="https://www.amazon.com/Battery-Charger-Balance-Discharger-Li-Ion/dp/B07YD3JNTZ">
 HTRC C150</a>
 because it is cheaper than other options, and comes with adapters and a battery bag.
+[Update 2026-12-08: I recommend the HOTA D6 if budget allows]
 If you want to purchase any other charger,
 ensure that they are able to 'storage discharge' batteries
 and have multiple failsafe options.
