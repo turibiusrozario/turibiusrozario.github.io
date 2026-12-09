@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Useful *Linux* Applications
+title: Useful Linux Applications
 date: 2026-04-19
 description: Linux applications that I use commonly
 thumbnail: assets/img/projects-thumbnail-desktop_applications.png
