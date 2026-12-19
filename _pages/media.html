@@ -8,73 +8,31 @@ nav_order: 1
 ---
 
 <!-- _pages/media.html: content lives in _data/media.yml -->
-{% assign media_items = site.data.media | sort: "date", "first" | reverse %}
-{% assign media_groups = media_items | group_by_exp: "item", "item.date | date: '%B %Y'" %}
+{% assign media_items = site.data.media | sort: "date", "first" | reverse %} {% assign media_groups = media_items | group_by_exp: "item", "item.date |
+date: '%B %Y'" %}
 
 <div class="media-gallery">
-{% for group in media_groups %}
+  {% for group in media_groups %}
   <h2 class="media-group-title">{% if group.name == blank %}Undated{% else %}{{ group.name }}{% endif %}</h2>
   <div class="media-grid">
-  {% for item in group.items %}
-    {% assign src = item.src | strip %}
-    {% assign kind = "image" %}
-    {% assign thumb = "" %}
-    {% assign full = "" %}
-    {% assign src_lower = src | downcase | split: "?" | first %}
-
-    {% if src contains "drive.google.com" %}
-      {% if src contains "/d/" %}
-        {% assign file_id = src | split: "/d/" | last | split: "/" | first | split: "?" | first %}
-      {% else %}
-        {% assign file_id = src | split: "id=" | last | split: "&" | first %}
-      {% endif %}
-      {% capture thumb %}https://drive.google.com/thumbnail?id={{ file_id }}&sz=w800{% endcapture %}
-      {% if item.type == "video" %}
-        {% assign kind = "iframe" %}
-        {% capture full %}https://drive.google.com/file/d/{{ file_id }}/preview{% endcapture %}
-      {% else %}
-        {% capture full %}https://drive.google.com/thumbnail?id={{ file_id }}&sz=w2400{% endcapture %}
-      {% endif %}
-    {% elsif src contains "youtube.com" or src contains "youtu.be" %}
-      {% if src contains "youtu.be/" %}
-        {% assign video_id = src | split: "youtu.be/" | last | split: "?" | first %}
-      {% elsif src contains "/shorts/" %}
-        {% assign video_id = src | split: "/shorts/" | last | split: "?" | first %}
-      {% else %}
-        {% assign video_id = src | split: "v=" | last | split: "&" | first %}
-      {% endif %}
-      {% assign kind = "iframe" %}
-      {% capture thumb %}https://i.ytimg.com/vi/{{ video_id }}/hqdefault.jpg{% endcapture %}
-      {% capture full %}https://www.youtube-nocookie.com/embed/{{ video_id }}?autoplay=1{% endcapture %}
-    {% elsif src contains "/s/" and src contains "://" %}
-      {% comment %} Nextcloud public share {% endcomment %}
-      {% assign nc_base = src | split: "/s/" | first %}
-      {% assign nc_token = src | split: "/s/" | last | split: "/" | first | split: "?" | first %}
-      {% capture thumb %}{{ nc_base }}/s/{{ nc_token }}/preview{% endcapture %}
-      {% capture full %}{{ nc_base }}/s/{{ nc_token }}/download{% endcapture %}
-      {% if item.type == "video" %}{% assign kind = "video" %}{% endif %}
-    {% else %}
-      {% if src contains "://" %}
-        {% assign full = src %}
-      {% else %}
-        {% assign full = src | relative_url %}
-      {% endif %}
-      {% assign ext = src_lower | split: "." | last %}
-      {% if item.type == "video" or ext == "mp4" or ext == "webm" or ext == "mov" or ext == "m4v" %}
-        {% assign kind = "video" %}
-      {% else %}
-        {% assign thumb = full %}
-      {% endif %}
-    {% endif %}
-
-    {% if item.thumb %}
-      {% if item.thumb contains "://" %}
-        {% assign thumb = item.thumb %}
-      {% else %}
-        {% assign thumb = item.thumb | relative_url %}
-      {% endif %}
-    {% endif %}
-    {% assign short = item.description | strip_html | truncate: 90 %}
+    {% for item in group.items %} {% assign src = item.src | strip %} {% assign kind = "image" %} {% assign thumb = "" %} {% assign full = "" %} {%
+    assign src_lower = src | downcase | split: "?" | first %} {% if src contains "drive.google.com" %} {% if src contains "/d/" %} {% assign file_id =
+    src | split: "/d/" | last | split: "/" | first | split: "?" | first %} {% else %} {% assign file_id = src | split: "id=" | last | split: "&" |
+    first %} {% endif %} {% capture thumb %}https://drive.google.com/thumbnail?id={{ file_id }}&sz=w800{% endcapture %} {% if item.type == "video" %}
+    {% assign kind = "iframe" %} {% capture full %}https://drive.google.com/file/d/{{ file_id }}/preview{% endcapture %} {% else %} {% capture full
+    %}https://drive.google.com/thumbnail?id={{ file_id }}&sz=w2400{% endcapture %} {% endif %} {% elsif src contains "youtube.com" or src contains
+    "youtu.be" %} {% if src contains "youtu.be/" %} {% assign video_id = src | split: "youtu.be/" | last | split: "?" | first %} {% elsif src contains
+    "/shorts/" %} {% assign video_id = src | split: "/shorts/" | last | split: "?" | first %} {% else %} {% assign video_id = src | split: "v=" | last
+    | split: "&" | first %} {% endif %} {% assign kind = "iframe" %} {% capture thumb %}https://i.ytimg.com/vi/{{ video_id }}/hqdefault.jpg{%
+    endcapture %} {% capture full %}https://www.youtube-nocookie.com/embed/{{ video_id }}?autoplay=1{% endcapture %} {% elsif src contains "/s/" and
+    src contains "://" %} {% comment %} Nextcloud public share {% endcomment %} {% assign nc_base = src | split: "/s/" | first %} {% assign nc_token =
+    src | split: "/s/" | last | split: "/" | first | split: "?" | first %} {% capture thumb %}{{ nc_base }}/s/{{ nc_token }}/preview{% endcapture %}
+    {% capture full %}{{ nc_base }}/s/{{ nc_token }}/download{% endcapture %} {% if item.type == "video" %}{% assign kind = "video" %}{% endif %} {%
+    else %} {% if src contains "://" %} {% assign full = src %} {% else %} {% assign full = src | relative_url %} {% endif %} {% assign ext =
+    src_lower | split: "." | last %} {% if item.type == "video" or ext == "mp4" or ext == "webm" or ext == "mov" or ext == "m4v" %} {% assign kind =
+    "video" %} {% else %} {% assign thumb = full %} {% endif %} {% endif %} {% if item.thumb %} {% if item.thumb contains "://" %} {% assign thumb =
+    item.thumb %} {% else %} {% assign thumb = item.thumb | relative_url %} {% endif %} {% endif %} {% assign short = item.description | strip_html |
+    truncate: 90 %}
 
     <figure
       class="media-item"
@@ -82,26 +40,33 @@ nav_order: 1
       data-kind="{{ kind }}"
       data-full="{{ full | escape }}"
       data-original="{{ src | escape }}"
-      {% if item.ratio %}data-fixed-ratio{% endif %}
+      {%
+      if
+      item.ratio
+      %}data-fixed-ratio{%
+      endif
+      %}
     >
-      <button type="button" class="media-thumb" aria-label="Open {% if kind == 'image' %}image{% else %}video{% endif %}{% if short != blank %}: {{ short | escape }}{% endif %}">
+      <button
+        type="button"
+        class="media-thumb"
+        aria-label="Open {% if kind == 'image' %}image{% else %}video{% endif %}{% if short != blank %}: {{ short | escape }}{% endif %}"
+      >
         {% if thumb != blank %}
-          <img src="{{ thumb | escape }}" alt="{{ short | escape }}" loading="lazy" decoding="async">
-        {% endif %}
-        {% if kind != "image" %}
-          <span class="media-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
-        {% endif %}
-        {% if short != blank %}
-          <span class="media-caption" aria-hidden="true">{{ short | escape }}</span>
+        <img src="{{ thumb | escape }}" alt="{{ short | escape }}" loading="lazy" decoding="async" />
+        {% endif %} {% if kind != "image" %}
+        <span class="media-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+        {% endif %} {% if short != blank %}
+        <span class="media-caption" aria-hidden="true">{{ short | escape }}</span>
         {% endif %}
       </button>
       {% if item.description %}
-        <figcaption hidden>{{ item.description | markdownify }}</figcaption>
+      <figcaption hidden>{{ item.description | markdownify }}</figcaption>
       {% endif %}
     </figure>
-  {% endfor %}
+    {% endfor %}
   </div>
-{% endfor %}
+  {% endfor %}
 </div>
 
 <dialog class="media-lightbox" aria-label="Media viewer">
