@@ -9,26 +9,12 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-projects",
-          title: "Projects",
-          description: "Personal projects, ranging from software and hardware to drones and larger projects. Some of these are tutorial-style, and some are just a fun watch.",
+  },{id: "nav-media",
+          title: "Media",
+          description: "Click on an item to see its details and play videos.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/projects/";
-          },
-        },{id: "nav-blog",
-          title: "Blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
-        },{id: "nav-publications",
-          title: "Publications",
-          description: "Publications are in reverse-chronological order, with pdf files where available.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
+            window.location.href = "/media/";
           },
         },{id: "nav-research",
           title: "Research",
@@ -37,21 +23,49 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/";
           },
-        },{id: "nav-notes",
-          title: "Notes",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/notes/";
-          },
         },{id: "nav-cv",
           title: "CV",
-          description: "",
+          description: "There&#39;s also a visual timeline all the way at the bottom! You can also click the download if you want the PDF version of my CV.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-my-meal-plan",
+        },{id: "dropdown-projects",
+              title: "Projects",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/projects/";
+              },
+            },{id: "dropdown-publications",
+              title: "Publications",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/publications/";
+              },
+            },{id: "dropdown-blog",
+              title: "Blog",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/blog/";
+              },
+            },{id: "dropdown-notes",
+              title: "Notes",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/notes/";
+              },
+            },{id: "dropdown-links",
+              title: "Links",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/links/";
+              },
+            },{id: "post-my-meal-plan",
         
           title: "My Meal Plan",
         
@@ -233,7 +247,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/resume.pdf", "_blank");
+          window.open("/assets/pdf/Rozario_Turibius_Resume.pdf", "_blank");
         },
       },{
         id: 'social-email',
