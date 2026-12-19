@@ -1,0 +1,57 @@
+<div class="container mt-3">
+  {% comment %}
+    Posts listed by slug in page.featured_posts.posts (file name without the date, e.g. nextcloud_guide)
+    are shown in that order; otherwise fall back to posts with `featured: true` in their front matter.
+  {% endcomment %}
+  {% assign featured_posts = '' | split: '' %}
+  {% if page.featured_posts.posts and page.featured_posts.posts.size > 0 %}
+    {% for slug in page.featured_posts.posts %}
+      {% assign match = site.posts | where: 'slug', slug | first %}
+      {% if match %}
+        {% assign featured_posts = featured_posts | push: match %}
+      {% endif %}
+    {% endfor %}
+  {% else %}
+    {% assign featured_posts = site.posts | where: 'featured', true %}
+  {% endif %}
+  {% if page.featured_posts.limit %}
+    {% assign featured_posts = featured_posts | slice: 0, page.featured_posts.limit %}
+  {% endif %}
+
+  {% for post in featured_posts %}
+    {% if post.redirect == blank %}
+      {% assign post_url = post.url | relative_url %}
+    {% elsif post.redirect contains '://' %}
+      {% assign post_url = post.redirect %}
+    {% else %}
+      {% assign post_url = post.redirect | relative_url %}
+    {% endif %}
+    <div class="row g-3 mb-3">
+      <div class="col-12">
+        <div class="card hoverable h-100">
+          <div class="row g-0">
+            {% if post.thumbnail %}
+              <div class="col-md-3">
+                <img
+                  src="{{ post.thumbnail | relative_url }}"
+                  class="img-fluid rounded-start"
+                  alt="post thumbnail"
+                  loading="lazy"
+                  style="height: 150px; width: 100%; object-fit: cover;"
+                >
+              </div>
+            {% endif %}
+            <div class="{% if post.thumbnail %}col-md-9{% else %}col-12{% endif %}">
+              <div class="card-body">
+                <h5 class="card-title">{{ post.title }}</h5>
+                <p class="card-text small">{{ post.description }}</p>
+                <p class="post-meta small mb-2">{{ post.date | date: '%B %d, %Y' }}</p>
+                <a href="{{ post_url }}" class="btn btn-sm btn-primary">Read more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>

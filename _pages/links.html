@@ -1,0 +1,47 @@
+---
+layout: page
+title: Links
+permalink: /links/
+description: External resources, websites, and open source projects that I find useful or have contributed to.
+display_categories: [Open Source, Websites]
+---
+
+<!-- _pages/links.html: content lives in _data/links.yml -->
+{% assign all_links = site.data.links | sort: "importance", "last" %}
+{% assign shown_titles = "" | split: "" %}
+
+<div class="projects links">
+{% for category in page.display_categories %}
+  {% assign categorized_links = all_links | where: "category", category %}
+  {% if categorized_links.size > 0 %}
+  <a id="{{ category | slugify }}" href=".#{{ category | slugify }}">
+    <h2 class="category">{{ category }}</h2>
+  </a>
+  <div class="row row-cols-1 row-cols-md-3">
+    {% for link in categorized_links %}
+      {% include link_card.liquid %}
+      {% assign shown_titles = shown_titles | push: link.title %}
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endfor %}
+
+{% assign other_links = "" | split: "" %}
+{% for link in all_links %}
+  {% unless shown_titles contains link.title %}
+    {% assign other_links = other_links | push: link %}
+  {% endunless %}
+{% endfor %}
+{% if other_links.size > 0 %}
+  {% if page.display_categories and page.display_categories.size > 0 %}
+  <a id="other" href=".#other">
+    <h2 class="category">Other</h2>
+  </a>
+  {% endif %}
+  <div class="row row-cols-1 row-cols-md-3">
+    {% for link in other_links %}
+      {% include link_card.liquid %}
+    {% endfor %}
+  </div>
+{% endif %}
+</div>

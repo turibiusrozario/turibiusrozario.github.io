@@ -1,0 +1,30 @@
+{% assign link_host = link.url | split: '://' | last | split: '/' | first | remove_first: 'www.' %}
+<div class="col">
+  <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
+    <div class="card h-100 hoverable">
+      {% if link.img %}
+        {% if link.img contains '://' %}
+          <img src="{{ link.img }}" class="card-img-top" alt="{{ link.title }} thumbnail" loading="lazy">
+        {% else %}
+          {% include figure.liquid loading="lazy" path=link.img sizes="250px" alt="link thumbnail" class="card-img-top" %}
+        {% endif %}
+      {% endif %}
+      <div class="card-body">
+        <h2 class="card-title">{{ link.title }}</h2>
+        {% if link.comment %}
+          <p class="card-text">{{ link.comment }}</p>
+        {% endif %}
+        <p class="card-text link-host">
+          {% if link_host contains 'github.com' %}
+            <i class="fa-brands fa-github"></i>
+          {% elsif link_host contains 'gitlab.com' %}
+            <i class="fa-brands fa-gitlab"></i>
+          {% else %}
+            <i class="fa-solid fa-arrow-up-right-from-square fa-sm"></i>
+          {% endif %}
+          {{ link_host }}
+        </p>
+      </div>
+    </div>
+  </a>
+</div>

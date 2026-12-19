@@ -4,7 +4,7 @@ permalink: /research/
 title: Research
 description: My intended focus is in the fields related to sustainability with a big focus on electrochemistry and transport phenomena.
 nav: true
-nav_order: 4
+nav_order: 2
 ---
 
 # Transient Behavior of Electrochemically Induced Oxygen Partial Pressure | Dr. Srikanth Gopalan

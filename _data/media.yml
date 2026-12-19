@@ -1,0 +1,34 @@
+# Items shown on /media/, newest first, grouped by month.
+# Fields:
+#   src:         (required) one of
+#                  - Nextcloud public share link   https://host/s/TOKEN
+#                  - Google Drive share link       https://drive.google.com/file/d/ID/view?usp=sharing
+#                  - YouTube link                  https://youtu.be/ID or https://www.youtube.com/watch?v=ID
+#                  - direct file URL               https://example.com/photo.jpg / clip.mp4
+#                  - local file                    assets/img/photo.jpg
+#   type:        (optional) image | video. Needed for Nextcloud/Drive videos; YouTube and
+#                .mp4/.webm/.mov/.m4v URLs are detected automatically. Default: image
+#   description: (optional) shown when the item is opened; Markdown allowed
+#   date:        (optional) YYYY-MM-DD; used for sorting and month headings
+#   thumb:       (optional) thumbnail URL, overrides the automatic one (recommended for
+#                direct video URLs, which have no automatic thumbnail)
+#   ratio:       (optional) width / height, e.g. 1.78 for 16:9. Only reserves space before the
+#                thumbnail loads; it is corrected automatically once loaded.
+# Shares must be public ("anyone with the link"). Nextcloud videos need server-side previews
+# (ffmpeg) for automatic thumbnails, otherwise set `thumb`.
+
+- src: https://alexandria.turibiusrozario.com/s/xjNxZdoJsGgdiGy
+  type: video
+  thumb: https://alexandria.turibiusrozario.com/s/nxFADBedj3Ej4ck/preview
+  ratio: 1.78
+  date: 2024-04-01
+  description: Extended Kalman filter supported neural network tracking the Lorenz system, compared with a classical EKF and an open-loop neural network.
+
+- src: assets/img/UAVs-DT-FB.jpg
+  date: 2024-03-01
+  description: Example local image. Replace with your own items.
+
+# - src: https://drive.google.com/file/d/FILE_ID/view?usp=sharing
+#   type: image
+#   date: 2025-06-01
+#   description: Example Google Drive image.

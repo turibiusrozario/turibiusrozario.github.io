@@ -24,10 +24,19 @@ announcements:
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 3 # leave blank to include all the news in the `_news` folder
 
-latest_posts:
+# latest_posts:
+#   enabled: true
+#   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
+#   limit: 3 # leave blank to include all the blog posts
+
+featured_posts:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  limit: 3 # leave blank to show every post listed below
+  # Post slugs (file name without the date) in display order.
+  # Remove the list (or leave it empty) to fall back to posts with `featured: true`.
+  posts:
+    - nextcloud_guide
+    - crash_cam
 ---
 
 Hi 👋, thank you for coming to my website!

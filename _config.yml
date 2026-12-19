@@ -59,9 +59,22 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://turibiusrozario.com/assets/img/og-image.png # The site-wide (default for all links) Open Graph preview image; must be an absolute URL, ideally 1200x630
+
+# Extra fields for the schema.org "Person" served on the about page (used when serve_schema_org: true)
+schema_person:
+  job_title: Mechanical Engineer
+  alumni_of:
+    - Boston University
+    - University of Maryland, Baltimore County
+  knows_about:
+    - Solid oxide electrolysis cells
+    - Hydrogen
+    - Electrochemistry
+    - Energy systems
+    - Energy policy
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -73,6 +86,7 @@ google_analytics: # your Google Analytics measurement ID (format: G-XXXXXXXXXX)
 cronitor_analytics: # cronitor RUM analytics site ID (format: XXXXXXXXX)
 pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
 openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX)
+goatcounter_code: turibius # your GoatCounter site code, i.e. the CODE in https://CODE.goatcounter.com
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag
 google_site_verification: CRq5etQ0feI1fxskpwh-HGEatzfaqyPhxQ1tzncPSUc # your google-site-verification ID (Google Search Console)
@@ -379,6 +393,7 @@ enable_google_analytics: false # enables google analytics
 enable_cronitor_analytics: false # enables cronitor RUM analytics
 enable_pirsch_analytics: false # enables Pirsch analytics (https://pirsch.io/)
 enable_openpanel_analytics: false # enables Openpanel analytics (https://openpanel.dev/)
+enable_goatcounter_analytics: true # enables GoatCounter analytics (https://www.goatcounter.com/)
 enable_google_verification: true # enables google site verification
 enable_bing_verification: true # enables bing site verification
 enable_masonry: true # enables automatic project cards arrangement

@@ -3,8 +3,7 @@ layout: page
 title: Projects
 permalink: /projects/
 description: Personal projects, ranging from software and hardware to drones and larger projects. Some of these are tutorial-style, and some are just a fun watch.
-nav: true
-nav_order: 1
+nav: false # listed under the "Explore" dropdown (_pages/dropdown.md)
 display_categories: [UAVs, Competitions, Hardware, Courses]
 horizontal: false
 ---

@@ -64,7 +64,7 @@
   <meta property="og:locale" content="{{ site.lang }}">
 
   <!-- Twitter card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="{% if page.og_image or site.og_image %}summary_large_image{% else %}summary{% endif %}">
   <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ title }}{% endif %}">
   <meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   {% if page.og_image or site.og_image %}
@@ -226,22 +226,54 @@
     {% endcase %}
   {% endfor %}
 
+  {% capture page_url %}{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}{% endcapture %}
+  {% capture page_description %}{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}{% endcapture %}
+  {% capture home_url %}{{ '/' | prepend: site.baseurl | prepend: site.url }}{% endcapture %}
   <script type="application/ld+json">
     {
-        "author":
-        {
-            "@type": "Person",
-            "name": "{{ author_name }}"
-        },
-        "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-        "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
-        "description": "{% if page.description %}{{ page.description }}{% else if site.description %}{{ site.description }}{% endif %}",
-        "headline": "{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}",
-        {% if sameaslinks != blank %}
-        "sameAs": {{ sameaslinks | jsonify }},
+      "@context": "https://schema.org",
+      {% if page.permalink == '/' %}
+      "@type": "ProfilePage",
+      "url": {{ home_url | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "@id": {{ home_url | append: '#person' | jsonify }},
+        "name": {{ author_name | strip | jsonify }},
+        "url": {{ home_url | jsonify }},
+        "description": {{ site.description | strip | jsonify }},
+        {% if page.profile.image %}
+        "image": {{ page.profile.image | prepend: '/assets/img/' | prepend: site.baseurl | prepend: site.url | jsonify }},
         {% endif %}
-        "name": "{{ author_name }}",
-        "@context": "https://schema.org"
+        {% if site.schema_person.job_title %}
+        "jobTitle": {{ site.schema_person.job_title | jsonify }},
+        {% endif %}
+        {% if site.schema_person.alumni_of %}
+        "alumniOf": [
+          {% for org in site.schema_person.alumni_of %}
+          { "@type": "CollegeOrUniversity", "name": {{ org | jsonify }} }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
+        {% endif %}
+        {% if site.schema_person.knows_about %}
+        "knowsAbout": {{ site.schema_person.knows_about | jsonify }},
+        {% endif %}
+        "sameAs": {{ sameaslinks | jsonify }}
+      }
+      {% else %}
+      "@type": "{% if is_blog_post %}BlogPosting{% else %}WebPage{% endif %}",
+      "url": {{ page_url | jsonify }},
+      "headline": {% if page.title %}{{ page.title | strip | jsonify }}{% else %}{{ author_name | strip | jsonify }}{% endif %},
+      "description": {{ page_description | strip | jsonify }},
+      {% if is_blog_post %}
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      {% endif %}
+      "author": {
+        "@type": "Person",
+        "@id": {{ home_url | append: '#person' | jsonify }},
+        "name": {{ author_name | strip | jsonify }},
+        "url": {{ home_url | jsonify }}
+      }
+      {% endif %}
     }
   </script>
 {% endif %}

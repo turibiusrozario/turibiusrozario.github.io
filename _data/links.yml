@@ -1,0 +1,27 @@
+# External resources shown on /links/.
+# Fields:
+#   title:    (required) card title
+#   url:      (required) full external URL
+#   comment:  (optional) why it's worth visiting; shown under the title
+#   category: (optional) must match an entry in `display_categories` in _pages/links.md to be grouped;
+#             links with no/unknown category are shown under "Other"
+#   img:      (optional) thumbnail, local path (assets/img/...) or full URL
+#   importance: (optional) lower numbers are shown first within a category
+
+- title: al-folio
+  url: https://github.com/alshedivat/al-folio
+  comment: The Jekyll theme this website is built on.
+  category: Open Source
+  importance: 1
+
+- title: Nextcloud
+  url: https://nextcloud.com
+  comment: Self-hosted replacement for Google Drive and Microsoft 365. See my guide on the blog.
+  category: Open Source
+  importance: 2
+
+- title: Climate Organization Map (COM)
+  url: https://climateorgmap.earth
+  comment: Find climate organizations in Massachusetts.
+  category: Websites
+  importance: 1

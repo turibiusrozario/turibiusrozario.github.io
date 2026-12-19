@@ -1,0 +1,21 @@
+# Local-only additions to docker-compose.yml (docker compose merges this file automatically).
+# Runs `bundle install` before serving so git-sourced gems (jekyll-terser) newer than the
+# prebuilt image get fetched, and caches installed gems in a named volume between runs.
+# Bypasses the image's entry_point.sh because it deletes the untracked Gemfile.lock, which
+# makes Bundler fail to resolve the git gem. Restart manually after editing _config.yml.
+# Reset the gem cache after changing the image tag:  docker compose down -v
+services:
+  jekyll:
+    command:
+      - bash
+      - -c
+      - >-
+        git config --global --add safe.directory '*' &&
+        bundle install &&
+        exec bundle exec jekyll serve --watch --port=8080 --host=0.0.0.0
+        --livereload --trace --force_polling
+    volumes:
+      - bundle-cache:/usr/local/bundle
+
+volumes:
+  bundle-cache:

@@ -2,8 +2,7 @@
 layout: default
 permalink: /blog/
 title: Blog
-nav: true
-nav_order: 2
+nav: false # listed under the "Explore" dropdown (_pages/dropdown.md)
 pagination:
   enabled: true
   collection: posts

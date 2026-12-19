@@ -26,7 +26,7 @@ layout: default
       rounded' %}
           {% endif %}
           {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
+      30vw, 60vw{% endcapture %}
           {%
             include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
             cache_bust=true
@@ -48,12 +48,22 @@ layout: default
       {% include news.liquid limit=true %}
     {% endif %}
 
+    {% comment %} Latest posts: replaced by featured posts below.
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
       <h2>
         <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
       </h2>
       {% include latest_posts.liquid %}
+    {% endif %}
+    {% endcomment %}
+
+    <!-- Featured posts -->
+    {% if page.featured_posts and page.featured_posts.enabled %}
+      <h2>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">featured posts</a>
+      </h2>
+      {% include featured_posts.liquid %}
     {% endif %}
 
     <!-- Featured projects -->
