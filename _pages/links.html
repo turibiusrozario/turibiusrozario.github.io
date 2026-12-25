@@ -3,17 +3,22 @@ layout: page
 title: Links
 permalink: /links/
 description: External resources, websites, and open source projects that I find useful or have contributed to.
-display_categories: [Open Source, Websites]
+# `key` is what _data/links.yml uses as `category`; `title` is the heading shown. Order here is page order.
+display_categories:
+  - key: contributions
+    title: I Contributed to This 🥳
+  - key: foss
+    title: Useful Projects (Open Source)
 ---
 
 <!-- _pages/links.html: content lives in _data/links.yml -->
 {% assign all_links = site.data.links | sort: "importance", "last" %} {% assign shown_titles = "" | split: "" %}
 
 <div class="projects links">
-  {% for category in page.display_categories %} {% assign categorized_links = all_links | where: "category", category %} {% if categorized_links.size
+  {% for category in page.display_categories %} {% assign categorized_links = all_links | where: "category", category.key %} {% if categorized_links.size
   > 0 %}
-  <a id="{{ category | slugify }}" href=".#{{ category | slugify }}">
-    <h2 class="category">{{ category }}</h2>
+  <a id="{{ category.key }}" href=".#{{ category.key }}">
+    <h2 class="category">{{ category.title }}</h2>
   </a>
   <div class="row row-cols-1 row-cols-md-3">
     {% for link in categorized_links %} {% include link_card.liquid %} {% assign shown_titles = shown_titles | push: link.title %} {% endfor %}

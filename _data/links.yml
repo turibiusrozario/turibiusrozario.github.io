@@ -3,7 +3,7 @@
 #   title:    (required) card title
 #   url:      (required) full external URL
 #   comment:  (optional) why it's worth visiting; shown under the title
-#   category: (optional) must match an entry in `display_categories` in _pages/links.md to be grouped;
+#   category: (optional) a `key` from `display_categories` in _pages/links.html (contributions, foss);
 #             links with no/unknown category are shown under "Other"
 #   img:      (optional) thumbnail, local path (assets/img/...) or full URL
 #   importance: (optional) lower numbers are shown first within a category
@@ -11,17 +11,41 @@
 - title: al-folio
   url: https://github.com/alshedivat/al-folio
   comment: The Jekyll theme this website is built on.
-  category: Open Source
-  importance: 1
+  category: foss
+  importance: 3
 
 - title: Nextcloud
   url: https://nextcloud.com
   comment: Self-hosted replacement for Google Drive and Microsoft 365. See my guide on the blog.
-  category: Open Source
-  importance: 2
+  category: foss
+  importance: 1
 
 - title: Climate Organization Map (COM)
   url: https://climateorgmap.earth
   comment: Find climate organizations in Massachusetts.
-  category: Websites
+  category: contributions
+  importance: 1
+
+- title: Fix the Grid
+  url: https://fix-the-grid.org/
+  comment: Campaign to make the New England grid cleaner and lower cost.
+  category: contributions
+  importance: 2
+
+- title: GrapheneOS
+  url: https://grapheneos.org/
+  comment: Operating system that I use on my phone that sandboxes Google and removes a LOT of clutter.
+  category: foss
+  importance: 2
+
+- title: Zen Browser
+  url: https://zen-browser.app/
+  comment: The cleanest browser I have used in terms of being clutter free.
+  category: foss
+  importance: 2
+
+- title: Simple Time Tracker
+  url: https://github.com/Razeeman/Android-SimpleTimeTracker
+  comment: This app has greatly helped me regain my time and help decide what activities to prioritize on.
+  category: foss
   importance: 1
