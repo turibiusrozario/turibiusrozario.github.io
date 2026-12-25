@@ -31,8 +31,8 @@ date: '%B %Y'" %}
     else %} {% if src contains "://" %} {% assign full = src %} {% else %} {% assign full = src | relative_url %} {% endif %} {% assign ext =
     src_lower | split: "." | last %} {% if item.type == "video" or ext == "mp4" or ext == "webm" or ext == "mov" or ext == "m4v" %} {% assign kind =
     "video" %} {% else %} {% assign thumb = full %} {% endif %} {% endif %} {% if item.thumb %} {% if item.thumb contains "://" %} {% assign thumb =
-    item.thumb %} {% else %} {% assign thumb = item.thumb | relative_url %} {% endif %} {% endif %} {% assign short = item.description | strip_html |
-    truncate: 90 %}
+    item.thumb %} {% else %} {% assign thumb = item.thumb | relative_url %} {% endif %} {% endif %} {% assign short = item.description | markdownify |
+    strip_html | strip | truncate: 90 %}
 
     <figure
       class="media-item"
@@ -54,6 +54,8 @@ date: '%B %Y'" %}
       >
         {% if thumb != blank %}
         <img src="{{ thumb | escape }}" alt="{{ short | escape }}" loading="lazy" decoding="async" />
+        {% elsif kind == "video" %}
+        <video src="{{ full | escape }}#t=0.1" muted playsinline preload="metadata" tabindex="-1" aria-hidden="true"></video>
         {% endif %} {% if kind != "image" %}
         <span class="media-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
         {% endif %} {% if short != blank %}

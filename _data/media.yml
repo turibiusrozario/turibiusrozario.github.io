@@ -10,25 +10,229 @@
 #                .mp4/.webm/.mov/.m4v URLs are detected automatically. Default: image
 #   description: (optional) shown when the item is opened; Markdown allowed
 #   date:        (optional) YYYY-MM-DD; used for sorting and month headings
-#   thumb:       (optional) thumbnail URL, overrides the automatic one (recommended for
-#                direct video URLs, which have no automatic thumbnail)
+#   thumb:       (optional) thumbnail URL, overrides the automatic one. Direct and local
+#                video files show their first frame if this is not set.
 #   ratio:       (optional) width / height, e.g. 1.78 for 16:9. Only reserves space before the
 #                thumbnail loads; it is corrected automatically once loaded.
 # Shares must be public ("anyone with the link"). Nextcloud videos need server-side previews
 # (ffmpeg) for automatic thumbnails, otherwise set `thumb`.
 
-- src: https://alexandria.turibiusrozario.com/s/xjNxZdoJsGgdiGy
+- src: assets/video/media-transition-test.mp4
   type: video
-  thumb: https://alexandria.turibiusrozario.com/s/nxFADBedj3Ej4ck/preview
-  ratio: 1.78
-  date: 2024-04-01
-  description: Extended Kalman filter supported neural network tracking the Lorenz system, compared with a classical EKF and an open-loop neural network.
+  date: 2026-07-20
+  description: >-
+    Testing transition of the BU UAV SUAS team's transitional airplane.
 
-- src: assets/img/UAVs-DT-FB.jpg
-  date: 2024-03-01
-  description: Example local image. Replace with your own items.
+- src: assets/video/media-checklist-rattle.mp4
+  type: video
+  date: 2026-06-25
+  description: >-
+    I am strict on checklists, and often I see people not believing in them. Here, a
+    flight checklist item was to rattle the airplane to ensure nothing comes off.
+    Performing this checklist damaged the airplane, but it was better to damage it
+    while on ground, than a catastrophic failure when airborne.
 
-# - src: https://drive.google.com/file/d/FILE_ID/view?usp=sharing
-#   type: image
-#   date: 2025-06-01
-#   description: Example Google Drive image.
+- src: https://alexandria.turibiusrozario.com/s/o3Jk8dSTNq8MYPA
+  date: 2025-12-24
+  description: >-
+    First time using my bucket of sand. Since LiPo fires are extremely dangerous and
+    typical fire extinguishers are mostly ineffective, I have a bucket of sand just
+    in case there is a potential fire. Here, the battery did not catch fire, but
+    immediately after seeing a small flame, I threw the battery into the sand. The
+    flame was from the ESC and flight controller of a drone being close enough where
+    they shorted each other.
+
+- src: https://alexandria.turibiusrozario.com/s/55z6MXYqWAdTNMF
+  date: 2025-08-02
+  description: >-
+    My first time riding (and partly flying) a glider.
+
+- src: assets/video/media-suas-2025.mp4
+  type: video
+  date: 2025-06-26
+  description: >-
+    Compilation of the experience at the 2025 SUAS Competition. The part in the
+    video where they dump iced water on me is because the temperature during
+    competition peaked at 110 °F. The final landing you see in this video was my
+    very last flight as part of a UMBC AIAA member.
+
+- src: https://drive.google.com/file/d/1zZrsAcwlJ9XQDS7WZOyYgy6bGz7-_0Io/view?usp=sharing
+  type: video
+  date: 2025-05-02
+  description: >-
+    Flight Readiness Review video for the 2025 SUAS competition.
+
+- src: assets/img/UAVs-URCAD2025.jpg
+  date: 2025-04-16
+  description: >-
+    Poster presentation for UMBC URCAD 2025, where I presented the capstone build of
+    a 12'1" 3D printed payload carrying airplane. The airplane in the background was
+    a 6' prototype.
+
+- src: https://drive.google.com/file/d/1rVoy1bOPAmfDAK1c0STveJ4zxp9qBVKv/view?usp=sharing
+  type: video
+  date: 2025-03-12
+  description: >-
+    Dynamic thrust test stand mounted on a car driving at about 55 mph. This
+    measures the true thrust produced by a propeller, though there are errors from
+    wind and turns. This was a major upgrade from the static thrust test stand.
+
+- src: assets/video/media-reverse-thrust.mp4
+  type: video
+  date: 2025-03-11
+  description: >-
+    Backending an airplane. This was only possible due to the reverse thrust ESC.
+
+- src: https://alexandria.turibiusrozario.com/s/BnXmkLrmCZasC4G
+  date: 2025-02-18
+  description: >-
+    Hand lamination of a foam wing with fiberglass, carbon fiber, and Kevlar in the
+    background. In the foreground, you can see my project lead intern holding the
+    air quality monitor, showing just how bad the air is from the epoxy (but it's
+    fine because we are wearing our respirators!)
+
+- src: assets/video/media-hotwire-cnc.mp4
+  type: video
+  date: 2025-01-01
+  description: >-
+    Hot wire CNC cutter in use. Previously we had to cut foam by hand using a hot
+    wire. Here, we have a CNC hot wire cutter prepare wing pieces for the
+    competition airplane.
+
+- src: https://alexandria.turibiusrozario.com/s/D2eoefBWtLSzaip
+  date: 2024-12-31
+  description: >-
+    Picture of a drone from a drone, with the UMBC campus in the background.
+
+- src: https://alexandria.turibiusrozario.com/s/WaL9yoR7XYkxQSc
+  type: video
+  date: 2024-12-30
+  description: >-
+    Demonstrating the auto-stabilization of an action camera attached to my drone. I
+    used two servos for tilt and roll. The tilt can be adjusted. The entire camera
+    can also be tilted and rolled with the head tracker (not shown here).
+
+- src: https://alexandria.turibiusrozario.com/s/884X7SBoCZpfnPF
+  date: 2024-12-30
+  description: >-
+    The final crash of 90" till midnight. We had repaired and flown the aircraft when
+    prior crashes had happened.
+
+- src: https://alexandria.turibiusrozario.com/s/SeS7q4znXHrPk5F
+  type: video
+  date: 2024-12-22
+  description: >-
+    Demonstrating an avoidance algorithm that I produced in MATLAB. This uses a
+    simple formula that would update an aircraft (in guided-mode) to go to a
+    different location when a collision with other airplanes or drones is probable.
+    The idea here is that, because RemoteID modules broadcast positions of drones,
+    their positions can be tracked for avoidance.
+
+- src: https://alexandria.turibiusrozario.com/s/4GJaMWdZwnxAEaX
+  type: video
+  date: 2024-12-07
+  description: >-
+    We were attempting to hot wire cut foam quickly. However, I miscalculated the
+    power needed for the wire, resulting in it becoming red hot. Also note that you
+    should wear respirators while doing this.
+
+- src: https://youtu.be/iaM9UqAQqPQ
+  date: 2024-11-18
+  description: >-
+    Testing my headtracker setup. I have an Arduino Nano attached to my FPV goggles
+    that can see the same feed as the camera (another goggle is showing what the
+    camera sees to you). This was the first test I did to verify if the setup is
+    reliable enough to be placed on an airplane.
+
+- src: https://alexandria.turibiusrozario.com/s/JaRNYfqY3KwXC4n
+  type: video
+  date: 2024-11-03
+  description: >-
+    One of my flights on Dovetail Scout (v2), recorded by someone on a FPV drone.
+
+- src: https://alexandria.turibiusrozario.com/s/Wn2BXA8z68KLgrm
+  date: 2024-09-22
+  description: >-
+    The second-most difficult process of producing carbon fiber landing gears is
+    when the epoxy has set and the composite has to be taken out of its mold. When
+    done right, this is easy. However, in this case, there was enough epoxy flowing
+    to unwanted places that opening the mold required a bit more manhandling.
+
+- src: https://alexandria.turibiusrozario.com/s/4S2GiLH6aaKPpHN
+  date: 2024-09-01
+  description: >-
+    Another airplane that I built. Here, I experimented with 3D printing the wing.
+    The wing felt extremely fragile, hence I attempted applying fiberglass for extra
+    support. Unfortunately without vacuum or stretch, the fiberglass leaves wrinkles.
+
+- src: https://alexandria.turibiusrozario.com/s/bqW2BWDqSWNAfpP
+  date: 2024-08-31
+  description: >-
+    Holding the 2024 DBF competition airplane like a fish. The airplane was named
+    *90" till midnight*. I believe the work that we do should have meaning, and this
+    airplane was named such to emphasize the risk of nuclear arsenals and adverse
+    effects of climate change.
+
+- src: https://alexandria.turibiusrozario.com/s/QzAqYELpDBPEoA2
+  date: 2024-07-31
+  description: >-
+    Poster presentation for my 2024 Summer research experience at University of
+    Wisconsin, Madison.
+
+- src: https://drive.google.com/file/d/1t3NHn66bhbhPoM03-5WaMWsAGMH6AJ5Z/view?usp=sharing
+  type: video
+  date: 2024-04-21
+  description: >-
+    Compilation of the 2024 DBF experience from UMBC AIAA.
+
+- src: https://drive.google.com/file/d/1baeylUsAc9vpszskus7tIp4RSmm61glN/view?usp=sharing
+  type: video
+  date: 2024-04-16
+  description: >-
+    For the 2024 DBF competition, we were trying to get a proof of flight video. I
+    was not experienced with flying airplanes with landing gears at that time,
+    particularly of this size. April in Maryland is windy. The numerous crashes
+    damaged the landing gears over and over again. After multiple attempts, I
+    finally managed to get a good-enough landing on the aircraft for the proof of
+    flight video.
+
+- src: assets/img/Research-Goel-URCAD-2024.jpg
+  date: 2024-04-10
+  description: >-
+    Poster presentation for UMBC URCAD 2024, where I presented my work on Kalman filter
+    assisted neural networks.
+
+- src: assets/video/media-thrust-test.mp4
+  type: video
+  date: 2024-02-10
+  description: >-
+    Before the dynamic thrust test stand was built, my club could measure only
+    static thrust, and even that too was difficult: a weight scale would have to be
+    placed forward of the propeller, therefore viewing it was a major safety hazard.
+    In this video, I attached my phone on a ruler, and the ruler in front of the
+    propeller. The phone was live streaming the thrust readings to my computer where
+    I could record it safely. Near the end of the video, you can see that even with
+    all the weights, the stand began moving.
+
+- src: assets/img/UAVs-DT-FS-1400.webp
+  date: 2023-12-29
+  description: >-
+    First 6" quadcopter that I built.
+
+- src: assets/img/coursesActivities-cube3000-1400.webp
+  date: 2023-05-16
+  description: >-
+    Undergraduate sophomore design course required us to build any easy-to-use toy.
+    This was an electronic fidget cube that I built. It vibrates!
+
+- src: assets/img/UAVs-DT-MiniWarrior-1400.webp
+  date: 2023-04-16
+  description: >-
+    Sub-250g airplane built in my sophomore year, costing less than eighty bucks
+    to build. This flew fast for its size, especially considering the hand built
+    nature.
+
+- src: https://alexandria.turibiusrozario.com/s/6kt72wFc63dnc28
+  date: 2023-04-12
+  description: >-
+    Research poster presentation at URCAD 2023.
