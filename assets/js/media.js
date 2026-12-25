@@ -11,15 +11,16 @@
 
   // Use each thumbnail's real aspect ratio so rows justify like a photo library.
   items.forEach((item) => {
-    const img = item.querySelector("img");
-    if (!img || item.hasAttribute("data-fixed-ratio")) return;
+    const media = item.querySelector("img, video");
+    if (!media || item.hasAttribute("data-fixed-ratio")) return;
+    const isVideo = media.tagName === "VIDEO";
     const setRatio = () => {
-      if (img.naturalWidth && img.naturalHeight) {
-        item.style.setProperty("--r", (img.naturalWidth / img.naturalHeight).toFixed(3));
-      }
+      const width = isVideo ? media.videoWidth : media.naturalWidth;
+      const height = isVideo ? media.videoHeight : media.naturalHeight;
+      if (width && height) item.style.setProperty("--r", (width / height).toFixed(3));
     };
-    if (img.complete) setRatio();
-    else img.addEventListener("load", setRatio, { once: true });
+    if (isVideo ? media.readyState >= 1 : media.complete) setRatio();
+    else media.addEventListener(isVideo ? "loadedmetadata" : "load", setRatio, { once: true });
   });
 
   function render(index) {
